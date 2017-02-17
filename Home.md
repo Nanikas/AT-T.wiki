@@ -4,6 +4,7 @@ Description:
 AT&T is one of the biggest communication companies helping people to connect with advance mobile services, High speed internet services and smart solution for business. IT is fast, secure and mobile connectivity. 
 
 Responsibilities:
+
 	Involved in various phases of Software Development Life Cycle (SDLC) of the application like Requirement Gathering, Design and Analysis and code development.
 
 	Created custom Angular directive for implementing accessibility features for eliminating cross browser compatibility.
