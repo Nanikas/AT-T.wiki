@@ -46,15 +46,28 @@ Responsibilities:
 	Used Bootstrap Grid System and CSS3 Media Queries to develop single responsive application with good user experience in all platforms like desktop's tablet's and mobile phones.
 
 	Developed custom bootstrap with brand appropriate styles, colors, animations and font icons.
+
 	We setup the development environment using Node JS, NPM, Grunt, Bower, GIT.
+
 	Used Karma for unit testing and Protractor for end to end testing.
+
 	Built a web dashboard using Node JS for monitoring projects build's health and test results.
-	Responsible to design various search forms, prototypes and also involved to create error validation code using JavaScript/JQuery.
+
+	Responsible to design various search forms, prototypes and also involved to create error validation code using 
+JavaScript/JQuery.
+
 	Developing Environment in Application Servers like Web sphere MQ, Oracle Web Logic and Tomcat.
+
 	Designed the front-end applications, user interactive (UI) web pages using web technologies like HTML5 (Local storage, Index DB) /CSS3, Angular JS and bootstrap.
+
 	Coding, testing of reusable JavaScript, CSS3, HTML5 libraries for complex UI controls.
+
 	Designed dynamic and browser compatible pages using HTML5/HTML, DHTML, CSS and JavaScript.
+
 	Developed page layouts, navigation, animation buttons and icons. 
+
 	Developed base Http service on top of Angular JS HTTP service to communicate backend web services Used JQuery plug-in for Drag-and-Drop, Widgets, Menus, User Interface and Forms.
+
 	User experience design encompasses traditional human-computer interaction (HCI) design, and extends it by addressing all aspects of a product or service as perceived by users.
+
 	Used Adobe Photoshop and Illustrator to create their statistical concepts. 
